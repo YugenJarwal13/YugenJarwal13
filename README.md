@@ -7,7 +7,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yugenjarwal)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://net-surf.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yugenjarwal13@gmail.com)
 
 </div>
@@ -18,18 +18,20 @@
 
 I'm a final-year CS student at BML Munjal University who builds things that actually ship - not just for assignments.
 
-I have interned at **TATA Communications** (built backend systems tracking 13,000+ employees), shipped a platform used by **1,000+ users** at U-Start, co-authored a **research paper on agentic browsers**, and built an AI browser that outperforms Brave's ad-blocker.
+I have interned at **TATA Communications** (designed the backend for employee data covering 13,000+ employees), **USTART** (led the web development team) and **Mind Web Solutions** (AI automation workflows). I built **MCP Guardian**, a security gateway for AI agents, and co-authored a **research paper on agentic browsers**. In January 2027, I join **SEW.AI** as a Software Engineering Intern.
 
-I work across the full stack - from Electron desktop apps and FastAPI backends to LangChain pipelines and YOLOv10 CV models. My focus is on **AI-native products**: systems where the intelligence is architectural, not bolted on.
+I work across the full stack - from Electron desktop apps and FastAPI backends to multi-agent systems and YOLOv10 CV models. My focus is on **AI-native products**: systems where the intelligence is architectural, not bolted on.
 
 ```python
 yugen = {
-    "currently"  : "Final Year B.Tech CSE @ BML Munjal University (CGPA: 8.87)",
-    "building"   : "NetSurf - an agentic AI desktop browser",
-    "interned_at": ["TATA Communications", "U-Start"],
+    "currently"  : "Final Year B.Tech CSE @ BML Munjal University (CGPA: 8.89)",
+    "next"       : "Software Engineering Intern @ SEW.AI (from 11 Jan 2027)",
+    "built"      : ["MCP Guardian - security gateway for AI agents",
+                    "NetSurf - agentic AI desktop browser"],
+    "interned_at": ["TATA Communications", "USTART", "Mind Web Solutions"],
     "research"   : "Co-authored paper on Intent-in-the-Loop agentic browsing",
-    "achievement": "Top 20 - Smart India Hackathon 2024 & 2025",
-    "open_to"    : ["SDE roles", "AI/ML internships", "Research collabs"],
+    "achievement": "Top 1,000 of 40,000 teams - Amazon ML Challenge 2026",
+    "open_to"    : ["Software Engineer", "Backend", "Full-Stack", "Applied AI"],
 }
 ```
 
@@ -47,6 +49,9 @@ yugen = {
 
 **AI / ML**
 
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
@@ -68,29 +73,43 @@ yugen = {
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-### 🌊 NetSurf - Agentic AI Browser *(Private · Research)*
-> Electron · React · TypeScript · Zustand · Multi-LLM (GPT-4o, Claude, Gemini)
+### 🛡️ MCP Guardian - Security Gateway for AI Agents
+> Python · CrewAI · Google ADK · A2A · FastAPI · React · SQLite · Docker · AWS EC2
 
-A fully functional Chrome-alternative desktop browser with an LLM reasoning loop embedded *inside* the browser process — no cloud daemon, no extension sandbox. Achieved **76% task success rate** on WebArena (+24pts over Playwright baseline) and **100/100 ad-blocking score**, outperforming Brave.
+AI agents trust whatever their tools tell them, so an attacker can hide instructions in a tool's description or its reply, or change a tool after it has been approved. MCP Guardian sits between the agent and its MCP tools, inspects both, then **allows, blocks or asks a human**.
+
+Evaluated on **1,762 benchmark cases** with a local Qwen3 4B model: **98.6% precision** and **74.4% recall**, against 39.1% recall for a regex baseline.
+
+[🌐 Live Demo](https://43-205-72-210.sslip.io/#/) · [📊 Evaluation Report](https://github.com/YugenJarwal13/MCPGuardian/blob/master/docs/evaluation_report.md) · [📂 Repo](https://github.com/YugenJarwal13/MCPGuardian)
+
+---
+
+### 🌊 NetSurf - Agentic AI Browser *(Private · Research)*
+> Electron · React · TypeScript · Tailwind CSS · Zustand · whisper.cpp · Llama.cpp · Multi-LLM (OpenAI, Anthropic, Google, OpenRouter)
+
+A fully functional Chrome-alternative desktop browser with an LLM reasoning loop embedded *inside* the browser process — no cloud daemon, no extension sandbox. It plans and carries out multi-step browsing tasks, shows live execution logs, and takes voice commands transcribed offline. Achieved **76% task success rate** on a 50-task WebArena subset (+24pts over Playwright baseline) and a **100/100 ad-blocking score**.
 
 **Co-authored research paper** on the Intent-in-the-Loop paradigm. Source code is private; browser is publicly downloadable.
 
-[🌐 Website & Download](https://net-surf.vercel.app/) · [📄 Showcase Repo](https://github.com/YugenJarwal13/NetSurf)
+[🌐 Website & Download](https://net-surf.vercel.app/) · [🎥 Demo](https://www.youtube.com/watch?v=BRdd47T5l-8) · [📄 Showcase Repo](https://github.com/YugenJarwal13/NetSurf)
 
 ---
 
 ### 🚗 Wrong-Way Vehicle Detection
 > YOLOv10m · OpenCV · Kalman SORT · Hungarian Algorithm · Scikit-learn
 
-End-to-end highway surveillance pipeline. **100% precision (zero false alarms)** on 1,718 frames of normal traffic. Achieved mAP@0.5 of 87–97% with real-time GPU inference at ~30 FPS on 1280×720 video. 7-condition zone-sequence validation engine with motion vector alignment.
+End-to-end highway surveillance pipeline. **Zero false alarms** on 1,718 frames of normal traffic, and 6 of 11 simulated violations caught. Achieved mAP@0.5 of 87–97% with real-time GPU inference at ~30 FPS on 1280×720 video. 7-condition zone-sequence validation engine with motion vector alignment.
 
 [📂 Repo](https://github.com/YugenJarwal13/Wrong-Way-Vehicle-Detection)
 
@@ -99,37 +118,40 @@ End-to-end highway surveillance pipeline. **100% precision (zero false alarms)**
 ### ⚖️ Legal Dark Pattern Detector
 > Mistral-7B · QLoRA Fine-Tuning · RAG · ChromaDB · Groq API · Streamlit
 
-Detects predatory clauses in Terms of Service documents using a **5-model hybrid inference architecture** (Mistral base, Mistral fine-tuned, Groq zero-shot, Groq few-shot, Groq RAG). RAG pipeline grounded in GDPR articles achieved **zero hallucinations**. Streamlit dashboard for side-by-side model comparison.
+Detects predatory clauses in Terms of Service documents using a **5-model hybrid inference architecture** (Mistral base, Mistral fine-tuned, Groq zero-shot, Groq few-shot, Groq RAG). The RAG pipeline grounded in GDPR articles did best, catching **25 of 30 predatory test clauses** with **no hallucinations counted**. Streamlit dashboard for side-by-side model comparison.
 
 [📂 Repo](https://github.com/YugenJarwal13/Legal-Dark-Pattern-Detector)
 
 ---
 
 ### 🇮🇳 India Tourism Perception Analysis
-> VADER · HuggingFace Transformers · ABSA · pytrends · YouTube Data API v3
+> XLM-RoBERTa · VADER · HuggingFace Transformers · ABSA · pytrends · YouTube Data API v3
 
-Research-grade NLP study across **6 Indian states** using Aspect-Based Sentiment Analysis on YouTube comments. Key finding: **influencers drive 6.1× more engagement** than official DMOs (Chi-squared: χ²=223.43, p<0.001). Cross-validated with Google Trends and Ministry of Tourism footfall data via Spearman correlation.
+NLP study of **50,852 YouTube comments** across **5 Indian states** using Aspect-Based Sentiment Analysis. Key findings: **influencer videos draw 6.1× more comments** than official tourism channels, and a warmer response (58.4% vs 49.3% positive, χ²=223.43, p<0.001). Cross-validated with Google Trends and Ministry of Tourism footfall data via Spearman correlation.
 
 [📂 Repo](https://github.com/YugenJarwal13/Indian-Tourism-Research-using-NLP)
 
 ---
 
 ### 📄 InternalDMS - Document Management System
-> FastAPI · React · PostgreSQL · SQLAlchemy · JWT · Docker
+> FastAPI · React · PostgreSQL · SQLAlchemy · JWT · Tailwind CSS
 
-Enterprise-grade internal DMS built during my TATA Communications internship. Team-based RBAC, audit logging, dynamic search, CRUD across files and folders, remote storage operations, and **99.9% uptime** in production. Served 13,000+ employees.
-
-[📂 Repo](https://github.com/YugenJarwal13/InternalDMS)
+Internal DMS built during my **TATA Communications** internship. Team-based RBAC, audit logging, search and filtering, CRUD across files and folders, and remote storage operations.
 
 ---
 
 ## Work Experience
 
-**Full Stack SDE Intern - TATA Communications** *(Jun 2025 – Jul 2025 · GK-1, New Delhi)*
-Built scalable employee data automation backend serving **13,000+ employees**. Developed InternalDMS with secure CRUD, audit logging, and 99.9% system uptime.
+**Software Engineering Intern - SEW.AI** *(Joining 11 Jan 2027 · 6 months)*
 
-**SDE Intern - U-Start** *(Mar 2025 – Oct 2025 · Gurugram)*
-Built the responsive [ustart.in](https://ustart.in) platform serving **1,000+ users** with a 391ms load time. Developed admin portal that reduced HR manual overhead by **40%**.
+**AI Engineering Intern - Mind Web Solutions** *(Jul 2026 – Sep 2026 · Remote)*  
+Built job-data collection and processing workflows for [TopJobOffer.com](https://topjoboffer.com), with URL normalization, authenticated application URL extraction and batch validation. Designed a multi-agent system that researches, writes, schedules and publishes content across **10+ social platforms**. Built data-processing workflows for AI-powered lead generation.
+
+**SDE Intern - TATA Communications** *(Jun 2025 – Jul 2025 · GK-1, New Delhi)*  
+Designed the backend for employee data management automation, covering **13,000+ employees**, with Django, SQL Server and Internal Talent System APIs. Chatbots and agents built by other teams connected to it. Also built InternalDMS with RBAC, audit logging and search.
+
+**Web Development Intern & Team Lead - USTART** *(Mar 2025 – Mar 2026 · Gurugram)*  
+Led the web development team building [ustart.in](https://ustart.in) in React. Developed an admin portal with role-based access, reducing manual HR overhead.
 
 ---
 
@@ -145,9 +167,12 @@ Built the responsive [ustart.in](https://ustart.in) platform serving **1,000+ us
 
 ## Achievements
 
-🏆 Top 20 - Smart India Hackathon (SIH) Internal Round - **2024 & 2025**
-📜 JP Morgan Chase Software Engineering Job Simulation (Forage) - Jul 2025
-🎓 CGPA: **8.87 / 10** - BML Munjal University
+🏆 Top 1,000 of 40,000 teams - **Amazon ML Challenge 2026**  
+🏆 Finalist among 11,000+ teams - **FarAway International Hackathon by Zuup**  
+🏆 Top 20 - Smart India Hackathon (SIH) Internal Round - **2024 & 2025**  
+🎓 Hero Group Merit Scholarship - 50% tuition waiver, BML Munjal University  
+📜 JP Morgan Chase Software Engineering Job Simulation (Forage) - Jul 2025  
+🎓 CGPA: **8.89 / 10** - BML Munjal University
 
 ---
 
@@ -178,9 +203,10 @@ Built the responsive [ustart.in](https://ustart.in) platform serving **1,000+ us
 
 ## Currently
 
-- 🔨 Shipping NetSurf v2.x and preparing research paper submission
+- 🚀 Joining SEW.AI as a Software Engineering Intern on 11 January 2027
+- 🔨 Improving MCP Guardian and NetSurf
 - 📖 Deep-diving into distributed systems and LLM inference optimization (Ollama, llama.cpp)
-- 🤝 Open to: full-time SDE roles, AI/ML internships, and research collaborations
+- 🤝 Open to: Software Engineer, Backend, Full-Stack and Applied AI roles, and research collaborations
 
 ---
 
